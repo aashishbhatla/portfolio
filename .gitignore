@@ -1,0 +1,6 @@
+.vercel
+.env.local
+.env*.local
+.env
+.claude/settings.local.json
+supabase/.temp/
